@@ -6,7 +6,7 @@ Esta carpeta contiene el modelo del equipo para responder: **¿cuántos pasajero
 
 | Archivo | Qué es |
 |---|---|
-| [`brote_metro.ipynb`](brote_metro.ipynb) | Cuaderno de Colab (ruta 🌿 Brote) con todo el análisis, de los datos al modelo. |
+| [`brote_metro.ipynb`](brote_metro.ipynb) | Cuaderno de Colab (ruta Brote) con todo el análisis, de los datos al modelo. |
 | `grafico_metro.png` | Gráfico principal: pasajeros esperados sin pandemia vs. reales en 2020. Lo genera el Paso 7 del cuaderno. |
 
 ## ¿Qué hace el modelo?
