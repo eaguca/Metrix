@@ -13,7 +13,7 @@ Esta carpeta contiene el modelo del equipo para responder: **¿cuántos pasajero
 
 Predice los pasajeros que habría movido **cada mes** el sistema completo (suma de las 14 líneas) si no hubiera habido pandemia. La diferencia entre lo esperado y lo real son los **pasajeros perdidos**.
 
-- **Datos:** [`datos/metro/metro_pasajeros_mensual.csv`](../datos/metro/metro_pasajeros_mensual.csv), una fila por mes y línea, de enero de 2011 a diciembre de 2020.
+- **Datos:** [`datos/metro/metro_pasajeros_mensual.csv`](../datos/metro_pasajeros_mensual.csv), una fila por mes y línea, de enero de 2011 a diciembre de 2020.
 - **Tipo de modelo:** regresión lineal (`LinearRegression` de scikit-learn).
 - **Pistas (variables):**
   - `t`: meses transcurridos desde enero de 2011 (tendencia).
