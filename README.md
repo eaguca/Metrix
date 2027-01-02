@@ -31,7 +31,7 @@ El equipo verificó el total de pasajeros de 2019 de todo el sistema (283.392.71
 
 ## Recomendación
 
-Usar la cifra esperada sin pandemia como referencia para medir la recuperación del sistema. Para cerrar 2020 con cifras comparables, conviene publicar los datos completos de diciembre de 2020.
+Usar la cifra esperada sin pandemia como referencia para medir qué tan rápido se recupera el sistema. Para cerrar 2020 con cifras comparables, conviene publicar los datos completos de diciembre de 2020.
 
 ## Límites
 
